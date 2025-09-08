@@ -9,5 +9,4 @@ This wiki shows **all possible GitHub Wiki features**.
 - [[Images and Media]]
 - [[Links and Navigation]]
 - [[Diagrams]]
-- [[Advanced Features]]
 
